@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+ background-color:#1D0800; 
+    color: white;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+}
+
+.logo {
+    color: orange;
+}
+
+nav a {
+    margin: 0 15px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.login-btn {
+    background: orange;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+.hero-text2 h2 {
+    font-size: 48px;
+}
+
+.hero-text2 p {
+    margin: 20px 0;
+    color: #ccc;
+}
+
+.hero-text2 img{
+    width: 350px;
+    height: 300px;
+}
+
+.order-btn {
+    background: orange;
+}
+
+.menu-btn {
+    background: transparent;
+    border: 1px solid orange;
+    color: orange;
+}
+
+.hero-image img {
+    width: 800;
+height: 400px;
+top: 157px;
+left: 926px;
+angle: 0 deg;
+opacity: 1;
+border-radius: 46px;
+
+}
+
+
+.menu {
+    padding: 60px;
+    text-align: center;
+}
+
+.menu h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+}
+
+.menu-items {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.card {
+background: #210A01;
+    padding: 20px;
+    border-radius: 20px;
+    width: 200px;
+}
+
+.card img {
+    width: 120px;
+}
+
+.mm{
+    width: 130px;
+    height: 80px;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+.card button {
+    background: orange;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.img img{
+    width: 900px;
+    height: 300px;
+    border-radius: 20px;
+    padding: 20px;
+}
+
+.hero-text p{
+    color: rgb(99, 99, 99);
+}
+
+.hero-text img{
+    width: 400px;
+    height: 200px;
+}
+.hero-text h2 {
+    font-size: 48px;
+}
+.oxrg{
+ width: 900px;
+    height: 300px;
+    padding: 0;
+}
+
+
+
